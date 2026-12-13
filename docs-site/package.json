@@ -18,6 +18,6 @@
   "overrides": {
     "adm-zip": "^0.6.0",
     "sharp": "^0.35.3",
-    "protobufjs": "^7.6.5"
+    "protobufjs": "^7.6.6"
   }
 }
